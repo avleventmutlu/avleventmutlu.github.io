@@ -2,7 +2,7 @@
 
 > Bu dosya, avleventmutlu.com.tr'deki hukuki rehberlerin soru ve kısa cevaplarını tek yerde toplar. Her cevabın ayrıntısı ve kaynakları bağlantıdaki sayfadadır. İçerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık yerine geçmez. Alıntılarda ilgili sayfanın bağlantısının kaynak olarak gösterilmesi rica olunur.
 
-Son güncelleme: 2026-11-13
+Son güncelleme: 2026-11-27
 
 
 
@@ -11,6 +11,66 @@ Son güncelleme: 2026-11-13
 
 
 
+
+## Büyükçekmece Adliyesi: İfade, Duruşma ve Dosya Takibi (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/buyukcekmece-adliyesi-ifade-durusma-rehberi.html (son kontrol: 2026-11-27)
+
+
+
+## Kentsel Dönüşümde İmza Vermeyen Hissedar Ne Olur? (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/kentsel-donusum-imza-vermeyen-hissedar.html (son kontrol: 2026-11-27)
+
+Binanız riskli yapı olarak tespit edildiyse, yeniden yapım ve müteahhit seçimi gibi kararlar için herkesin imzası gerekmez. Hisseleri oranında maliklerin salt çoğunluğu (yarıdan bir fazlası) yeterlidir. Karara katılmayanın payı, rayiç değerden az olmamak üzere açık artırmayla diğer maliklere satılabilir. Bu kural 6306 sayılı Kanun'un 6. maddesine dayanır.
+
+## Site Aidatı Çok Yüksek: Aidata İtiraz ve Hesap Sorma (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/site-aidati-yuksek-itiraz-hesap-sorma.html (son kontrol: 2026-11-27)
+
+Yönetici aidatı tek başına belirleyemez. Aidat, kat malikleri kurulunun onayladığı işletme projesine dayanır. Maysıs 2026'da kabul edilen 7579 sayılı Kanun, onaylı proje yokken yapılacak geçici artışı yeniden değerleme oranıyla sınırladı. Usulsüz artışa karşı iptal davası açabilirsiniz.
+
+## Aile Konutu Şerhi: Eşin Rızası Olmadan Ev Satılır mı? (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/aile-konutu-serhi-esin-rizasi-olmadan-satis.html (son kontrol: 2026-11-27)
+
+Ailenin birlikte oturduğu ev, tapuda yalnızca bir eşin adına kayıtlı olsa bile "aile konutu"dur. Malik eş, diğer eşin açık rızası olmadan bu evi satamaz, başkasına devredemez, üzerinde ipotek gibi bir hak kuramaz ve kira sözleşmesini feshedemez (TMK m.194). Bu korumayı güçlendirmenin yolu tapuya aile konutu şerhi koydurmaktır.
+
+## Mirastan Kalan Ev Nasıl Paylaşılır? Ortaklığın Giderilmesi
+Kaynak: https://avleventmutlu.com.tr/makale/mirastan-kalan-ev-ortakligin-giderilmesi-davasi.html (son kontrol: 2026-11-27)
+
+Mirastan kalan bir evde hiçbir miragçı ortak kalmaya zorlanamaz. Anlaşma sağlanamazsa her miragçı tek başına ortaklığın giderilmesi (izale-i şuyu) davası açabilir. Ev fiziki olarak bölünemiyorsa mahkeme satışına karar verir ve bedel paylar oranında dağıtılır.
+
+## Kat Karşılığı Sözleşme İmzalamadan Önce: 10 Madde (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/kat-karsiligi-insaat-sozlesmesi-dikkat-edilecekler.html (son kontrol: 2026-11-27)
+
+Kat karşılığı inşaat sözleşmesi, arsa payının müteahhide devrini içerdiği için noterde düzenleme şeklinde yapılmalıdır. Adi yazılı ya da "onaylatma" şeklindeki sözleşme geçersizdir. Kentsel dönüşümde ya da arsasını müteahhide veren malik için en büyük risk, teminatsız tapu devri ve belirsiz teslim tarihidir.
+
+## Müteahhit Daireyi Teslim Etmiyor, İskân Yok: Haklarınız
+Kaynak: https://avleventmutlu.com.tr/makale/muteahhit-daireyi-teslim-etmiyor-iskan-yok.html (son kontrol: 2026-11-27)
+
+Teslim tarihi geçmişse müteahhide noterden ihtarname çekip uygun bir ek süre verin. Süre sonunda ya geciken her ay için tazminat isteyerek teslimi beklersiniz ya da sözleşmeden dönüp ödediğinizi geri istersiniz. Hangi yolun uygun olduğu, daireyi projeden mi aldığınıza yoksa arsa sahibi mi olduğunuza göre değişir.
+
+## Hisseli Tapuda Önalım (Şufa) Davası ve Süresi (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/hisseli-tapu-onalim-sufa-davasi.html (son kontrol: 2026-11-27)
+
+Paylı mülkiyette bir paydaş payını diğer paydaşlar dışında birine satarsa, siz o payı alıcıdan geri alma hakkına sahipsiniz (TMK m.732). Bu hakkı satışın size noterden bildirildiği tarihten itibaren 3 ay, her hâlde satıştan itibaren 2 yıl içinde dava açarak kullanmalısınız.
+
+## İşyeri Kirası: Kira Tespiti ve Tahliye Rehberi (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/isyeri-kirasi-tespit-tahliye-rehberi.html (son kontrol: 2026-11-27)
+
+Dükkân, ofis gibi çatılı işyerlerinde kira artışı bir önceki kira yılının 12 aylık TÜFE ortalamasını geçemez (TBK m.344). Kira 5 yıldan uzun sürdüyse ya da piyasanın çok gerisinde kaldıysa kira tespit davasıyla emsallere göre güncellenebilir. Tahliye ise ancak kanunda sayılan sebeplerden biriyle mümkündür. Her iki uyuşmazlıkta da dava öncesi arabulucuya gitmek zorunludur.
+
+## Eşim Çocuğu Göstermiyor: Kişisel İlişki Kararı (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/esim-cocugu-gostermiyor-kisisel-iliski.html (son kontrol: 2026-11-27)
+
+Çocukla kişisel ilişki (görüşme) kararı varsa ve karşı taraf çocuğu teslim etmiyorsa, kararı adliye aracılığıyla zorla uygulatabilirsiniz. Karar yoksa önce mahkemeden kişisel ilişki kurulmasını istemeniz gerekir. Kararların tekrar tekrar engellenmesi velayetin değiştirilmesi için geçerli bir sebep olabilir.
+
+## İlk Kez Uyuşturucu Kullanma: TCK 191 Erteleme (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/ilk-kez-uyusturucu-kullanma-tck-191-erteleme.html (son kontrol: 2026-11-27)
+
+Kullanmak için uyuşturucu bulundurma ya da kullanma suçunun cezası 2 ila 5 yıl hapistir (TCK m.191/1). İlk kez yakalanan kişi hakkında savcılık dava açmaz; kamu davasının açılmasını 5 yıl süreyle ertelemek zorundadır. Bu sürede denetimli serbestlik yükümlülüklerine uyulursa dosya kapanır.
+
+## Galeriden Alınan Araç Hasarlı Çıktı: İade ve Haklar (2026)
+Kaynak: https://avleventmutlu.com.tr/makale/galeriden-alinan-arac-hasarli-cikti-ayipli-arac.html (son kontrol: 2026-11-27)
+
+Araba galeriden alındıysa işlem bir tüketici işlemidir ve 6502 sayılı Tüketicinin Korunması Hakkında Kanun uygulanır. Satışta bildirilmeyen hasar, değişen parça ya da düşürülmüş kilometre ayıptır. Bu durumda dört hakkınız vardır: aracı iade edip paranızı geri almak, bedelden indirim istemek, ücretsiz onarım ya da ayıpsız bir benzeriyle değişim.
 
 ## Banka Hesabı, IBAN ve Dolandırıcılık: Durumunuza Göre Ne Yapmalı?
 Kaynak: https://avleventmutlu.com.tr/makale/banka-hesabi-iban-magduriyeti-rehberi.html (son kontrol: 2026-11-18)
