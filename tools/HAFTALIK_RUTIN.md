@@ -98,6 +98,7 @@ gerçekten aradığı konulara odaklanabilir. Her aday konu için aşağıdaki p
   itiraz imkânı, toplu mağduriyet).
 - Makale ile aynı konunun dilekçesini birlikte yayınla ve birbirine bağla; dilekçe sayfaları
   harekete geçmek üzere olan kişiyi karşılar.
+- Aday havuzuna önce `tools/KONU_HAVUZU.md` listesini al; yayımlanan konuyu orada `[x]` ile işaretle ve yeni güçlü adayları listeye ekle.
 - Puanlama tablosunu rutin özetinde göster (aday konular, puanlar, seçilenler ve gerekçe).
 - **Metin yine yalnızca bilgilendiricidir:** "bize ulaşın", "hemen arayın", başarı vaadi,
   ücret bilgisi yazılmaz; `yeni_icerik.py` denetimi aynen uygulanır.
