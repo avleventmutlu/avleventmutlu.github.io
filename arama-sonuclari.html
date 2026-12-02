@@ -296,9 +296,14 @@
 
     var kelime = '';
 
+    function kacis(t) {
+      return String(t).replace(/[&<>"']/g, function(c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; });
+    }
+    function kucuk(t) { return String(t || '').toLocaleLowerCase('tr-TR'); }
+
     function ara(k) {
-      kelime = k.toLowerCase().trim();
-      document.getElementById('aramaBaslik').innerHTML = '"<span>' + k + '</span>" için sonuçlar';
+      kelime = kucuk(k).trim();
+      document.getElementById('aramaBaslik').innerHTML = '"<span>' + kacis(k) + '</span>" için sonuçlar';
       document.getElementById('yeniArama').value = k;
 
       // Sheets'e kaydet
@@ -309,7 +314,7 @@
       Promise.all([
         fetch('makaleler.json').then(r => r.json()).catch(() => []),
         fetch('haberler.json').then(r => r.json()).catch(() => []),
-        fetch('dilekce.json').then(r => r.json()).catch(() => [])
+        fetch('dilekceler.json').then(r => r.json()).catch(() => [])
       ]).then(function(sonuclar) {
         var makaleler = sonuclar[0];
         var haberler = sonuclar[1];
@@ -346,7 +351,7 @@
         if (dFiltre.length) {
           html += '<div class="sonuc-grup">';
           html += '<div class="sonuc-grup-baslik">Dilekçeler <span class="sonuc-sayi">' + dFiltre.length + '</span></div>';
-          html += dFiltre.map(d => '<a href="dilekce.html" class="sonuc-kart"><div class="sonuc-tip">Dilekçe</div><div><div class="sonuc-baslik">' + d.baslik + '</div><p class="sonuc-ozet">' + d.aciklama + '</p><span class="sonuc-kategori">' + d.kategori + '</span></div></a>').join('');
+          html += dFiltre.map(d => '<a href="/dilekce/' + d.id + '.html" class="sonuc-kart"><div class="sonuc-tip">Dilekçe</div><div><div class="sonuc-baslik">' + d.baslik + '</div><p class="sonuc-ozet">' + d.aciklama + '</p><span class="sonuc-kategori">' + d.kategori + '</span></div></a>').join('');
           html += '</div>';
         }
 
@@ -355,17 +360,17 @@
     }
 
     function ara_filtre(item, k) {
-      return (item.baslik || '').toLowerCase().includes(k) ||
-             (item.ozet || '').toLowerCase().includes(k) ||
-             (item.kategori || '').toLowerCase().includes(k) ||
-             (item.icerik || '').toLowerCase().includes(k);
+      return kucuk(item.baslik).includes(k) ||
+             kucuk(item.ozet).includes(k) ||
+             kucuk(item.kategori).includes(k) ||
+             kucuk(item.icerik).includes(k);
     }
 
     function ara_filtre_dilekce(item, k) {
-      return (item.baslik || '').toLowerCase().includes(k) ||
-             (item.aciklama || '').toLowerCase().includes(k) ||
-             (item.kategori || '').toLowerCase().includes(k) ||
-             (item.icerik || '').toLowerCase().includes(k);
+      return kucuk(item.baslik).includes(k) ||
+             kucuk(item.aciklama).includes(k) ||
+             kucuk(item.kategori).includes(k) ||
+             kucuk(item.icerik).includes(k);
     }
 
     function yeniAramaYap() {
