@@ -74,3 +74,30 @@ Hızlı yazı fırsatları: sorgu | gösterim | pozisyon | önerilen başlık
   varsa en fazla 2 sayfanın title/description/ilk paragrafını iyileştirir.
 - Bilgisayar kapalıysa içerik rutini 10:17'de kendi başına (web araştırmasıyla) çalışır.
   Aynı hafta iki kez yayın yapılmaz: commit başlığındaki `[haftalik-icerik]` etiketi kontrol edilir.
+
+## 6. Konu seçimi: müvekkil potansiyeli analizi
+
+Reklam yasağı yazının **metnini** bağlar; konu seçimi ise hukuki sorunu olan kişinin
+gerçekten aradığı konulara odaklanabilir. Her aday konu için aşağıdaki puanlamayı yap
+(her ölçüt 0–3) ve en yüksek toplamı alan konuları seç:
+
+| Ölçüt | 3 puan | 0 puan |
+|---|---|---|
+| Arama niyeti | Sorun yaşayan kişi arıyor ("… ne yapmalıyım", "… itiraz", "… dilekçesi", "… cezası ne kadar") | Merak/akademik ("… tarihçesi") |
+| Avukat ihtiyacı | Dava, savunma, icra veya karmaşık usul gerektiriyor | Kişinin tek başına çözebileceği basit işlem |
+| Süre ve aciliyet | Kısa hak düşürücü süre var (ödeme emrine 7 gün, ifade çağrısı, gözaltı, işe iade 1 ay, mirasın reddi 3 ay, itiraz süreleri) | Süre baskısı yok |
+| Uyuşmazlık değeri | Özgürlük, velayet, tazminat, kıdem, miras, taşınmaz gibi yüksek değer | Düşük değerli, tek seferlik |
+| Büro alanı ve bölge | Ceza, aile, iş, icra, miras, gayrimenkul, tüketici; İstanbul Avrupa yakasında sık görülen sorunlar | Büronun çalışmadığı alan |
+| Sitede boşluk | Konu sitede yok; zayıf kategoriler (aile, iş, miras, gayrimenkul, icra, tüketici) | Benzer sayfa zaten var (yamyamlık) |
+| Kanıt | Search Console'da gösterimi var veya GA'da iletişim tıklaması getiren sayfalarla aynı küme | Hiç talep sinyali yok |
+
+- Talep sinyalini WebSearch ile doğrula: "insanlar ayrıca soruyor" soruları, forumlarda
+  (ör. şikâyet ve soru-cevap siteleri) sık sorulan sorular, haberlerde etkilenen kişi sayısı.
+- Gündem haberinde de aynı ölçütü kullan: yalnızca çok konuşulan değil, **okurun hakkını
+  kullanmak için harekete geçmesi gereken** gelişmeleri seç (yeni süre, yeni hak, yeni ceza,
+  itiraz imkânı, toplu mağduriyet).
+- Makale ile aynı konunun dilekçesini birlikte yayınla ve birbirine bağla; dilekçe sayfaları
+  harekete geçmek üzere olan kişiyi karşılar.
+- Puanlama tablosunu rutin özetinde göster (aday konular, puanlar, seçilenler ve gerekçe).
+- **Metin yine yalnızca bilgilendiricidir:** "bize ulaşın", "hemen arayın", başarı vaadi,
+  ücret bilgisi yazılmaz; `yeni_icerik.py` denetimi aynen uygulanır.
