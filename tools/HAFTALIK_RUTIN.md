@@ -57,3 +57,20 @@ python3 tools/seo_bakim.py
 # 4) Canlı kontrol: yayınlanan sayfaların sitede güncel olduğunu doğrula
 python3 tools/canli_kontrol.py
 ```
+
+## 5. Search Console verisinin içerik rutinine bağlanması
+
+- Pazartesi 08:57 **Haftalık SEO raporu** (site sahibinin bilgisayarında, Search Console /
+  Bing / GA'yı tarayıcıdan okur) raporu gönderdikten sonra içerik rutinini
+  (`trig_01HA7p4yoFQ3GbMBBych34W5`) `fire_trigger` ile tetikler ve `text` alanına şu listeyi ekler:
+
+```
+SEARCH CONSOLE FIRSATLARI (hafta: YYYY-AA-GG)
+Hızlı yazı fırsatları: sorgu | gösterim | pozisyon | önerilen başlık
+İyileştirilecek sayfalar: sayfa URL'si | sorgu | gösterim | TO | pozisyon
+```
+
+- İçerik rutini bu listeyi görürse kalıcı içerik konusunu buradan seçer; sayfa zaten
+  varsa en fazla 2 sayfanın title/description/ilk paragrafını iyileştirir.
+- Bilgisayar kapalıysa içerik rutini 10:17'de kendi başına (web araştırmasıyla) çalışır.
+  Aynı hafta iki kez yayın yapılmaz: commit başlığındaki `[haftalik-icerik]` etiketi kontrol edilir.
