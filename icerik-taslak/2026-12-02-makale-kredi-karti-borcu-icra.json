@@ -1,0 +1,102 @@
+{
+  "tur": "makale",
+  "id": "kredi-karti-borcu-icraya-dustu-ne-yapmali-2026",
+  "baslik": "Kredi Kartı Borcu İcraya Düştü: Ödeme Emri, Maaş Haczi, İtiraz ve Yapılandırma (2026)",
+  "seo_baslik": "Kredi Kartı Borcu İcraya Düştü: Ne Yapmalı? (2026)",
+  "aciklama": "Kredi kartı borcu icraya düşerse ne olur? Ödeme emrine 7 gün içinde itiraz, maaş haczi sınırı, haczedilemeyen mallar, faiz kontrolü ve yapılandırma.",
+  "kategori": "İcra Hukuku",
+  "tarih": "2026-12-02",
+  "ozet": "Ödenmeyen kredi kartı borcunda banka önce hesabı kat eder, ardından icra takibi başlatır. Ödeme emrinin tebliğinden sonra 7 günlük itiraz süresi, maaşın en fazla dörtte birine haciz kuralı ve faiz hesabının kontrolü borçlunun en çok bilmesi gereken konulardır.",
+  "kisa_cevap": "Kredi kartı borcu için başlatılan ilamsız icra takibinde ödeme emri tebliğ edildikten sonra <strong>7 gün içinde</strong> borca veya faize itiraz edilebilir; itiraz edilmezse takip kesinleşir ve haciz aşamasına geçilir. Maaşa ancak <strong>dörtte birini aşmamak üzere</strong> haciz konulabilir (İİK m. 83). Kredi kartı borcu nedeniyle <strong>hapis cezası verilmez</strong>; ancak icra dairesinde verilen ödeme taahhüdüne uyulmaması tazyik hapsine yol açabilir. Borcu kabul ediyorsanız bankayla yapılandırma veya icra dairesinde taksit taahhüdü seçenekleri değerlendirilebilir.",
+  "bolumler": [
+    {
+      "baslik": "Kredi Kartı Borcu Hangi Aşamada İcraya Düşer?",
+      "paragraflar": [
+        "Asgari ödeme tutarı art arda ödenmediğinde banka kartı kullanıma kapatır ve borçluya ihtarname göndererek hesabı kat eder; yani borcun tamamını muaccel hâle getirir. Ödeme yapılmazsa dosya bankanın hukuk birimine veya anlaşmalı avukatlara devredilir ve icra takibi başlatılır. Bazı durumlarda alacak, varlık yönetim şirketlerine de devredilebilir; bu hâlde takip yeni alacaklı adına sürer ve borçlunun itiraz hakları devam eder.",
+        "Takipten önce gelen avukat yazıları ve telefonlar ile resmi icra evrakını birbirinden ayırmak önemlidir. Resmi ödeme emri, icra dairesi tarafından tebligat yoluyla veya e-Devlet'teki elektronik tebligat adresinize gönderilir. Kendisini avukat veya icra memuru olarak tanıtıp acil para isteyen aramalara karşı <a href=\"/makale/icra-dosyaniz-var-mesaji-gercek-mi.html\">icra dosyanız var mesajı gerçek mi</a> yazımızdaki kontrolleri yapabilirsiniz."
+      ]
+    },
+    {
+      "baslik": "Ödeme Emrine 7 Gün İçinde İtiraz",
+      "paragraflar": [
+        "Kredi kartı alacakları için genellikle ilamsız icra takibi yapılır. İcra ve İflas Kanunu'na göre borçlu, ödeme emrinin tebliğinden itibaren <strong>7 gün içinde</strong> icra dairesine itiraz edebilir. İtiraz borcun tamamına, bir kısmına, faize veya imzaya yönelik olabilir. Süresinde yapılan itiraz takibi durdurur; alacaklı bu durumda itirazın kaldırılması veya itirazın iptali yoluna gitmek zorunda kalır.",
+        "İtirazın gerekçe gösterilmeden de yapılabildiği hâllerde dahi, borcun kabul edilen kısmının açıkça belirtilmesi önerilir. Haksız itirazın, alacaklının açacağı davada icra inkâr tazminatına yol açabileceği unutulmamalıdır. Örnek metin için <a href=\"/dilekce/ilamsiz-takibe-borca-itiraz-dilekcesi.html\">ilamsız takibe borca itiraz dilekçesi</a> sayfamıza bakabilirsiniz."
+      ]
+    },
+    {
+      "baslik": "Faiz ve Masraflar Nasıl Kontrol Edilir?",
+      "paragraflar": [
+        "Kredi kartı işlemlerinde uygulanabilecek azami akdi ve gecikme faiz oranları Türkiye Cumhuriyet Merkez Bankası tarafından belirlenir ve her ay ilan edilir. Takip talebindeki faiz oranının, ilgili dönem için TCMB'nin ilan ettiği azami oranı aşıp aşmadığı kontrol edilmelidir. Ayrıca faize faiz yürütülüp yürütülmediği ve takip masraflarının dosyaya doğru yansıtılıp yansıtılmadığı incelenmelidir.",
+        "Faize yönelik itirazlar da 7 günlük süre içinde yapılmalıdır. Süre geçtikten sonra yalnızca sınırlı hâllerde (örneğin şikâyet yolunun açık olduğu usulsüzlüklerde) icra mahkemesine başvurulabilir."
+      ]
+    },
+    {
+      "baslik": "Maaşa ve Hesaplara Haciz Konulabilir mi?",
+      "paragraflar": [
+        "Takip kesinleştikten sonra alacaklı, borçlunun maaşına, banka hesaplarına, aracına ve taşınmazlarına haciz isteyebilir. İİK m. 83'e göre maaş, ücret ve benzeri gelirlere, borçlunun ve ailesinin geçimi için gerekli miktar düşüldükten sonra, kural olarak <strong>dörtte birini aşmamak üzere</strong> haciz konulabilir. Aynı maaş üzerinde birden fazla haciz varsa bunlar sıraya girer; aynı anda dörtte birden fazla kesinti yapılamaz.",
+        "İİK m. 82, bazı malların haczedilemeyeceğini düzenler; borçlu ve ailesi için gerekli ev eşyası ve mesleğin icrası için gerekli araçlar bu kapsamdadır. Emekli maaşlarında ise kural olarak borçlunun rızası olmadan haciz yapılamaz. Ayrıntılar için <a href=\"/makale/emekli-maasina-haciz-konulur-mu.html\">emekli maaşına haciz konulur mu</a> ve <a href=\"/makale/e-haciz-nedir-nasil-kaldirilir.html\">e-haciz nedir, nasıl kaldırılır</a> yazılarımızı inceleyebilirsiniz. Haczedilemeyecek bir mala haciz konulduysa <a href=\"/dilekce/haczedilmezlik-sikayeti-dilekce.html\">haczedilmezlik şikâyeti</a> yoluna başvurulabilir."
+      ]
+    },
+    {
+      "baslik": "Kredi Kartı Borcundan Hapis Cezası Var mı?",
+      "paragraflar": [
+        "Kredi kartı borcunun ödenmemesi tek başına suç değildir ve hapis cezasına yol açmaz. Anayasa'nın 38. maddesi, yalnızca sözleşmeden doğan bir yükümlülüğün yerine getirilmemesi nedeniyle kimsenin özgürlüğünden alıkonulamayacağını düzenler.",
+        "Bununla birlikte icra dairesinde borcu taksitle ödeme taahhüdünde bulunulur ve bu taahhüde uyulmazsa, İİK m. 340 uyarınca alacaklının şikâyeti üzerine <strong>tazyik hapsi</strong> gündeme gelebilir. Mal beyanında bulunmamak da ayrıca yaptırıma bağlanmıştır. Bu nedenle ödenemeyecek bir taahhüt verilmemesi önemlidir. Konunun genel çerçevesini <a href=\"/makale/borc-alip-odememek-suc-mu-borctan-hapis-var-mi.html\">borç alıp ödememek suç mu</a> yazımızda anlattık."
+      ]
+    },
+    {
+      "baslik": "Yapılandırma ve Diğer Seçenekler",
+      "paragraflar": [
+        "Borcu kabul eden ancak tek seferde ödeyemeyen borçlu, bankayla yapılandırma görüşmesi yapabilir. Takip başladıktan sonra yapılan anlaşmaların yazılı olması ve icra dosyasına bildirilmesi, sonradan doğabilecek tartışmaları önler. Ödeme yapıldıktan sonra dosyanın kapatılması ve hacizlerin kaldırılması için alacaklıdan veya icra dairesinden yazı istenmelidir.",
+        "Takibin kredi siciline yansıması ve kapanan borcun kayıtlarda nasıl görüneceği konusunda <a href=\"/makale/icra-sicile-isler-mi.html\">icra sicile işler mi</a> yazımıza bakabilirsiniz. Her dosyada borç miktarı, faiz hesabı ve borçlunun gelir durumu farklı olduğundan izlenecek yol da değişir."
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "soru": "Kredi kartı borcu kaç yılda zamanaşımına uğrar?",
+      "cevap": "Kredi kartı sözleşmesinden doğan alacaklarda Türk Borçlar Kanunu'nun genel hükümleri uygulanır ve genel zamanaşımı süresi on yıldır. İcra takibi ve borçlunun bazı işlemleri zamanaşımını keser; somut dosyada sürenin hesaplanması ayrıca değerlendirilmelidir."
+    },
+    {
+      "soru": "İtiraz süresini kaçırdım, ne yapabilirim?",
+      "cevap": "Süre geçtikten sonra takip kesinleşir. Tebligat usulsüzse usulsüz tebligat şikâyeti yoluyla süre yeniden başlatılabilir. Borcun ödendiği veya zamanaşımına uğradığı belgelerle ispatlanabiliyorsa icra mahkemesine başvurulabilir; menfi tespit davası da ayrı bir seçenektir."
+    },
+    {
+      "soru": "Maaş hesabımdaki paraya haciz konulabilir mi?",
+      "cevap": "Maaşın haczedilebilecek kısmı dörtte birle sınırlıdır. Maaş hesabına yatan paranın tamamına bloke konulması tartışmalıdır ve bu durumda icra mahkemesine şikâyette bulunulabilir."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "2004 sayılı İcra ve İflas Kanunu (m. 62, 82, 83, 340) — mevzuat.gov.tr",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3"
+    },
+    {
+      "ad": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu — mevzuat.gov.tr",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5464&MevzuatTur=1&MevzuatTertip=5"
+    },
+    {
+      "ad": "TCMB — Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları",
+      "url": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Istatistikler/Bankacilik%2BVerileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari"
+    }
+  ],
+  "kaynak_metni": "Azami faiz oranları her ay değiştiğinden güncel oranlar TCMB'nin resmi sayfasından kontrol edilmelidir.",
+  "ilgili": [
+    {
+      "baslik": "İlamsız Takibe Borca İtiraz Dilekçesi",
+      "url": "/dilekce/ilamsiz-takibe-borca-itiraz-dilekcesi.html"
+    },
+    {
+      "baslik": "Maaş Haczinin Kaldırılması Dilekçesi",
+      "url": "/dilekce/maas-haczi-kaldirma-dilekce.html"
+    },
+    {
+      "baslik": "E-Haciz Nedir, Nasıl Kaldırılır?",
+      "url": "/makale/e-haciz-nedir-nasil-kaldirilir.html"
+    },
+    {
+      "baslik": "İcra Sicile İşler mi?",
+      "url": "/makale/icra-sicile-isler-mi.html"
+    }
+  ]
+}

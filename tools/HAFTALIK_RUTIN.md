@@ -11,7 +11,13 @@ Bu dosya, her hafta otomatik çalışan içerik görevinin uyduğu kuralları ta
   yargı paketleri, dolandırıcılık uyarıları.
 - Sitede aynı konu zaten varsa yeni sayfa açma (anahtar kelime yamyamlığı);
   `grep -ril "<anahtar kelime>" haber makale` ile kontrol et.
-- Haftada en fazla 2 yazı. Google'ın ölçekli içerik (scaled content abuse) politikası
+- Ayrıca her hafta **1 kalıcı içerik** (makale veya dilekçe) ekle: insanların hukuki
+  sorunla karşılaştığında aradığı, sitede henüz sayfası olmayan bir konu seç
+  (ör. "… ne yapmalıyım", "… dilekçesi", "… itiraz", "… cezası"). Varsa makale ile
+  ilgili dilekçeyi birlikte yayınla ve birbirine bağla.
+- Taslaktaki `tur` alanı: `haber`, `makale` veya `dilekce`. Dilekçede ek olarak
+  `nereye`, `sure`, `dilekce_metni` alanları zorunludur (örnek: `icerik-taslak/` klasörü).
+- Haftada en fazla 3 içerik. Google'ın ölçekli içerik (scaled content abuse) politikası
   nedeniyle nicelik değil özgün değer önemlidir.
 
 ## 2. Google çekirdek güncellemeleri (Mart, Mayıs, Kasım 2026) ile uyum
@@ -43,7 +49,8 @@ Avukatlık Kanunu m.55, TBB Meslek Kuralları ve TBB Reklam Yasağı Yönetmeli�
 
 ```bash
 # 1) Taslak oluştur: icerik-taslak/YYYY-AA-GG-konu.json (örnek: mevcut taslaklar)
-python3 tools/yeni_icerik.py icerik-taslak/YYYY-AA-GG-konu.json
+python3 tools/yeni_icerik.py icerik-taslak/YYYY-AA-GG-konu.json [diğer-taslaklar.json ...]
+# Birbirine bağlantı veren taslaklar aynı komutta verilmelidir.
 # 2) Genel SEO bakımı (sitemap, meta tutarlılığı) — yeni_icerik.py zaten çalıştırır
 python3 tools/seo_bakim.py
 # 3) Commit ve main dalına push → GitHub Pages birkaç dakikada yayına alır

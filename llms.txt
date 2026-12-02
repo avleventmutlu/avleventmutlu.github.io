@@ -22,6 +22,9 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Rehberler (Makaleler)
 
+- [Tahliye Taahhütnamesi Geçerli mi? Şartları, Bir Aylık Süre ve İcra Yoluyla Tahliye (2026)](https://avleventmutlu.com.tr/makale/tahliye-taahhutnamesi-gecerli-mi-2026.html): Tahliye taahhütnamesi ne zaman geçerlidir? Sözleşmeyle aynı gün imzalanan taahhüt, boş tarihli belge, bir aylık süre, icra takibi ve kiracının itiraz hakları.
+- [Kredi Kartı Borcu İcraya Düştü: Ödeme Emri, Maaş Haczi, İtiraz ve Yapılandırma (2026)](https://avleventmutlu.com.tr/makale/kredi-karti-borcu-icraya-dustu-ne-yapmali-2026.html): Kredi kartı borcu icraya düşerse ne olur? Ödeme emrine 7 gün içinde itiraz, maaş haczi sınırı, haczedilemeyen mallar, faiz kontrolü ve yapılandırma.
+- [Uzaklaştırma Kararı Nasıl Alınır? 6284 Sayılı Kanun'da Süre, İhlal ve İtiraz (2026)](https://avleventmutlu.com.tr/makale/uzaklastirma-karari-nasil-alinir-6284-ihlal-itiraz-2026.html): 6284 sayılı Kanun'a göre uzaklaştırma kararı nereden ve nasıl alınır, kaç ay sürer, ihlal edilirse ne olur, karara nasıl itiraz edilir? Adım adım rehber.
 - [Büyükçekmece Adliyesi'nde İfade, Duruşma ve Dosya Takibi: Beylikdüzü, Esenyurt ve Büyükçekmece İçin Rehber (2026)](https://avleventmutlu.com.tr/makale/buyukcekmece-adliyesi-ifade-durusma-rehberi.html): Beylikdüzü, Esenyurt ve Büyükçekmece'deki dosyalar Büyükçekmece Adliyesi'nde görülür. İfadeye ya da duruşmaya gitmeden önce bilmeniz gerekenler, dosyanızı UYAP'tan takip etme ve süreler.
 - [Kentsel Dönüşümde İmza Vermeyen Hissedar Ne Olur? Salt Çoğunluk, Payın Satışı ve Kiracının Hakları (2026)](https://avleventmutlu.com.tr/makale/kentsel-donusum-imza-vermeyen-hissedar.html): Riskli yapıda kararlar hisse oranına göre salt çoğunlukla alınır. Katılmayan malikin payı rayiç değerden az olmamak üzere satılır. 4 Şubat 2026 yönetmeliğiyle ne değişti?
 - [Site Aidatı Çok Yüksek: Aidata İtiraz, Yönetimden Hesap Sorma ve 2026 Kat Mülkiyeti Değişikliği](https://avleventmutlu.com.tr/makale/site-aidati-yuksek-itiraz-hesap-sorma.html): 2026 değişikliğiyle aidatı belirleyen işletme projesi kat malikleri kurulunun onayına bağlandı. Onay yoksa geçici artış yeniden değerleme oranını geçemiyor. İtiraz yolları ve süreler.
@@ -247,6 +250,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Güncel Haberler
 
+- [2027 Yeniden Değerleme Oranı Yüzde 27,83 Oldu: Trafik Cezaları, Harçlar ve İdari Para Cezaları Artıyor](https://avleventmutlu.com.tr/haber/2027-yeniden-degerleme-orani-yuzde-27-83-trafik-cezalari-harclar.html) (2 Aralık 2026)
 - [Yargıtay: 3 Yıl Sonra Boyası Atan Sıfır Araç Gizli Ayıp Sayıldı, Ayıpsız Misliyle Değişim Onandı](https://avleventmutlu.com.tr/haber/yargitay-sifir-arac-tavan-boyasi-gizli-ayip-misliyle-degisim-2026.html) (2 Aralık 2026)
 - [Yargıtay: Kalp Emojisi Tek Başına Kusur Değil, Gizli Ortam Kaydı Hukuka Aykırı Delil](https://avleventmutlu.com.tr/haber/yargitay-emoji-bosanma-ortam-dinlemesi-karari-2026.html) (13 Kasım 2026)
 - [Yargıtay: Evin İhtiyaçları Karşılanmayınca Markete Borç Yapan Kadın Kusurlu Sayılamaz](https://avleventmutlu.com.tr/haber/yargitay-evin-ihtiyaclari-borc-yapan-es-kusursuz-2026.html) (13 Kasım 2026)
@@ -281,6 +285,8 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 - [KVKK Aydınlatma Metni](https://avleventmutlu.com.tr/kvkk-aydinlatma-metni.html)
 
 ## Dilekçe Örnekleri
+- [Uzaklaştırma Kararı Talep Dilekçesi (6284 Sayılı Kanun) Örneği](https://avleventmutlu.com.tr/dilekce/uzaklastirma-karari-talep-dilekcesi-6284.html): Şiddete uğrayan veya şiddet tehlikesi altında olan kişinin aile mahkemesinden evden uzaklaştırma, yaklaşmama ve iletişim yasağı gibi önleyici tedbirleri istemesi için örnek dilekçe; istenebilecek tedbirler ve dikkat edilecek noktalar.
+- [Uzaklaştırma Kararına İtiraz Dilekçesi (6284 m. 9) Örneği](https://avleventmutlu.com.tr/dilekce/uzaklastirma-kararina-itiraz-dilekcesi-6284.html): Hakkında 6284 sayılı Kanun uyarınca uzaklaştırma, yaklaşmama veya iletişim yasağı kararı verilen kişinin, tefhim veya tebliğden itibaren iki hafta içinde aile mahkemesine itiraz etmesi için örnek dilekçe ve itirazda ileri sürülebilecek gerekçeler.
 - [Duruşma Gününün Öne Alınması Talep Dilekçesi](https://avleventmutlu.com.tr/dilekce/durusma-gununun-one-alinmasi-dilekcesi.html): Uzak bir tarihe bırakılan duruşmanın öne alınmasını mahkemeden istemek için örnek dilekçe. Tutukluluk, sağlık, yurt dışına çıkış, nafaka veya çocukla ilgili acil durumlar gibi gerekçeler ve mahkemenin takdir yetkisi.
 - [Cezaevi Nakil Talep Dilekçesi (Aileye Yakın Cezaevine Nakil)](https://avleventmutlu.com.tr/dilekce/cezaevi-nakil-talep-dilekcesi.html): Hükümlü veya tutuklunun ailesine yakın, sağlık veya eğitim imkânı olan başka bir ceza infaz kurumuna nakli için örnek dilekçe. Nereye verileceği, tutuklularda yargı merciinin görüşü, gerekçe ve eklenecek belgeler.
 - [İnfazın Ertelenmesi Talep Dilekçesi (5275 m. 17)](https://avleventmutlu.com.tr/dilekce/infazin-ertelenmesi-talep-dilekcesi.html): Kesinleşen hapis cezası için çağrı kâğıdı alan hükümlünün, cezanın infazının ertelenmesini Cumhuriyet başsavcılığından istemesi için örnek dilekçe. Kasıtlı suçlarda 3, taksirli suçlarda 5 yıl sınırı, bir yıllık erteleme ve gerekli belgeler.
