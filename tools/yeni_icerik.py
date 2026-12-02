@@ -108,8 +108,13 @@ def denetle(t, planlanan=()):
         hata("İçerik çok kısa (%d kelime, en az %d)" % (kelime, MIN_KELIME))
     for href in re.findall(r'href="(/[^"#]*)', tum) + [i["url"] for i in t.get("ilgili", [])]:
         yol = href.lstrip("/") or "index.html"
-        if not os.path.exists(os.path.join(KOK, yol)) and yol not in planlanan:
+        if yol in planlanan:
+            continue
+        if not os.path.exists(os.path.join(KOK, yol)):
             hata("Kırık iç bağlantı: " + href)
+        hedef = open(os.path.join(KOK, yol), encoding="utf-8", errors="ignore").read()
+        if 'http-equiv="refresh"' in hedef or re.search(r'name="robots" content="[^"]*noindex', hedef):
+            hata("Bağlantı yönlendirme/noindex sayfasına gidiyor, asıl sayfaya bağlantı verin: " + href)
     return kelime
 
 
