@@ -62,7 +62,7 @@ python3 tools/canli_kontrol.py
 
 - Pazartesi 08:57 **Haftalık SEO raporu** (site sahibinin bilgisayarında, Search Console /
   Bing / GA'yı tarayıcıdan okur) raporu gönderdikten sonra içerik rutinini
-  (`trig_01HA7p4yoFQ3GbMBBych34W5`) `fire_trigger` ile tetikler ve `text` alanına şu listeyi ekler:
+  (`trig_01HvNCy3Q9zMXQjgeTE5Zz13`) `fire_trigger` ile tetikler ve `text` alanına şu listeyi ekler:
 
 ```
 SEARCH CONSOLE FIRSATLARI (hafta: YYYY-AA-GG)
