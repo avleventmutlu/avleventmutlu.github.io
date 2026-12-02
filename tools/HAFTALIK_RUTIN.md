@@ -54,4 +54,6 @@ python3 tools/yeni_icerik.py icerik-taslak/YYYY-AA-GG-konu.json [diğer-taslakla
 # 2) Genel SEO bakımı (sitemap, meta tutarlılığı) — yeni_icerik.py zaten çalıştırır
 python3 tools/seo_bakim.py
 # 3) Commit ve main dalına push → GitHub Pages birkaç dakikada yayına alır
+# 4) Canlı kontrol: yayınlanan sayfaların sitede güncel olduğunu doğrula
+python3 tools/canli_kontrol.py
 ```
