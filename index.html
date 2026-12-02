@@ -1190,11 +1190,11 @@
         <div class="form-row">
           <div class="form-grup">
             <label for="formAd">Adınız Soyadınız</label>
-            <input type="text" id="formAd" placeholder="Ad Soyad" required>
+            <input type="text" id="formAd" placeholder="Ad Soyad" maxlength="80" required>
           </div>
           <div class="form-grup">
             <label for="formTel">Telefon</label>
-            <input type="tel" id="formTel" placeholder="05XX XXX XX XX" required>
+            <input type="tel" id="formTel" placeholder="05XX XXX XX XX" maxlength="20" required>
           </div>
         </div>
         <div class="form-grup">
@@ -1212,7 +1212,7 @@
         </div>
         <div class="form-grup">
           <label for="formMesaj">Davanızı Kısaca Anlatın</label>
-          <textarea id="formMesaj" rows="4" placeholder="Konuyu kısaca yazınız..."></textarea>
+          <textarea id="formMesaj" rows="4" placeholder="Konuyu kısaca yazınız..." maxlength="1200"></textarea>
         </div>
         <button type="submit" class="form-gonder-btn">Gönder →</button>
         <div class="form-basari" id="formBasari">✓ Talebiniz iletildi. Teşekkür ederiz.</div>
