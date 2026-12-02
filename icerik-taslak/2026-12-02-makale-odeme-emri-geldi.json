@@ -1,0 +1,106 @@
+{
+  "tur": "makale",
+  "id": "odeme-emri-geldi-ne-yapmaliyim-itiraz-suresi-2026",
+  "baslik": "Ödeme Emri Geldi, Ne Yapmalıyım? 7 Gün, 5 Gün ve İtiraz Yolları (2026)",
+  "seo_baslik": "Ödeme Emri Geldi Ne Yapmalıyım? İtiraz Süresi (2026)",
+  "aciklama": "İcra ödeme emri geldiğinde süreler kısadır: genel takipte 7 gün, çek ve senette 5 gün. Borca ve imzaya itiraz, mal beyanı ve süre kaçarsa olacaklar.",
+  "kategori": "İcra Hukuku",
+  "tarih": "2026-12-02",
+  "ozet": "İcra dairesinden gelen ödeme emri, borçluya ödeme, itiraz ve mal beyanı için kısa süreler tanır. Takibin türüne göre süre ve itiraz mercii değişir; yanlış yere veya geç yapılan itiraz takibi durdurmaz.",
+  "kisa_cevap": "Önce ödeme emrinin üzerindeki <strong>takip türüne</strong> ve <strong>tebliğ tarihine</strong> bakın. Genel haciz yoluyla ilamsız takipte borca veya imzaya itiraz, tebliğden itibaren <strong>7 gün içinde icra dairesine</strong> yapılır ve süresinde yapılan itiraz takibi durdurur (İİK m. 62, 66). Çek, senet ve poliçeye dayanan kambiyo takibinde ise süre <strong>5 gündür</strong> ve itiraz <strong>icra mahkemesine</strong> yapılır; icra dairesine verilen itiraz bu takipte sonuç doğurmaz (İİK m. 168-169). Borcu kabul etmiyorsanız süreyi kaçırmamak, kabul ediyorsanız ödeme veya mal beyanı yükümlülüğünü yerine getirmek gerekir.",
+  "bolumler": [
+    {
+      "baslik": "Ödeme Emri Nedir, Neden Gelir?",
+      "paragraflar": [
+        "Ödeme emri, bir alacaklının mahkeme kararı olmadan icra dairesinde başlattığı takip üzerine borçluya gönderilen resmî bildirimdir. Kredi kartı ve tüketici kredisi borçları, faturalar, kira alacakları, senet ve çekler en sık karşılaşılan örneklerdir. Ödeme emri, borcun gerçekten var olduğunu kanıtlamaz; yalnızca alacaklının bu iddiayla takip başlattığını gösterir.",
+        "Ödeme emri genellikle e-Devlet üzerinden elektronik tebligatla, adres kayıt sistemindeki adrese posta yoluyla veya ilan yoluyla tebliğ edilir. Süreler tebliğ tarihinden işlemeye başladığı için tebligatı almamak süreyi durdurmaz; bu konuyu <a href=\"/makale/tebligat-almamak-suc-mu-tebligati-almazsam-ne-olur.html\">tebligatı almazsam ne olur</a> yazımızda anlattık. SMS veya e-posta ile gelen “icra dosyanız var” mesajlarının bir kısmı dolandırıcılık amaçlıdır; gerçek bir takip olup olmadığını e-Devlet'teki icra dosyası sorgulamasından kontrol edebilirsiniz (bkz. <a href=\"/makale/icra-dosyaniz-var-mesaji-gercek-mi.html\">icra dosyanız var mesajı gerçek mi</a>)."
+      ]
+    },
+    {
+      "baslik": "İlk Adım: Takip Türünü ve Tebliğ Tarihini Belirleyin",
+      "paragraflar": [
+        "Ödeme emrinin üst kısmında takibin türü ve örnek numarası yer alır. Uygulamada en sık görülen <strong>örnek 7</strong>, genel haciz yoluyla ilamsız takiptir; <strong>örnek 10</strong> ise kambiyo senetlerine (çek, bono, poliçe) dayanan takiptir. Kira alacakları ve tahliye için ayrı örnekler kullanılır. Hangi sürenin ve hangi merciin geçerli olduğunu bu ayrım belirler.",
+        "Tebliğ tarihi, sürenin başlangıcıdır. Elektronik tebligatta bildirim, adrese ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır. Fiziki tebligatta ise zarfın veya tebliğ mazbatasının üzerindeki tarih esas alınır. Tebliğ tarihini ve ödeme emrinin bir örneğini mutlaka saklayın."
+      ]
+    },
+    {
+      "baslik": "Genel Takipte (Örnek 7) 7 Günlük İtiraz",
+      "paragraflar": [
+        "İlamsız takipte borçlu, ödeme emrinin tebliğinden itibaren <strong>7 gün içinde</strong> itirazını icra dairesine dilekçeyle veya sözlü olarak bildirebilir (İİK m. 62). Borcun tamamına veya bir kısmına itiraz edilebilir; kısmi itirazda kabul edilen kısım için takip devam eder. Dilekçe örneği için <a href=\"/dilekce/ilamsiz-takibe-borca-itiraz-dilekcesi.html\">ilamsız takibe borca itiraz dilekçesi</a> sayfamıza bakabilirsiniz.",
+        "Takip konusu belgedeki imza borçluya ait değilse, bu durumun itirazda <strong>ayrıca ve açıkça</strong> belirtilmesi gerekir; aksi hâlde belge takip bakımından borçlu tarafından imzalanmış kabul edilebilir. Süresinde yapılan itiraz takibi kendiliğinden durdurur (İİK m. 66). Bu aşamadan sonra alacaklı takibe devam edebilmek için mahkemeye başvurmak zorundadır."
+      ]
+    },
+    {
+      "baslik": "Çek, Senet ve Poliçede (Örnek 10) 5 Günlük Süre",
+      "paragraflar": [
+        "Kambiyo senetlerine dayanan takipte borçlunun itiraz süresi <strong>5 gündür</strong> ve itiraz icra dairesine değil, <strong>icra mahkemesine</strong> yapılır (İİK m. 168-169). Bu ayrım uygulamada en çok hak kaybına yol açan noktadır: Yanlışlıkla icra dairesine verilen itiraz bu takipte geçerli sayılmaz ve süre işlemeye devam eder. Ödeme emrine karşı şikâyet de aynı 5 günlük süreye tabidir.",
+        "Kambiyo takibinde itiraz, takibi kendiliğinden durdurmaz; icra mahkemesinin ayrıca takibin durdurulmasına karar vermesi gerekir. İmza inkârında mahkeme imza incelemesi yaptırır. Bu takiplerde ödeme ve mal beyanı süresi ise kaynaklarda 10 gün olarak gösterilmektedir; ödeme emrinde yazılı süre esas alınmalıdır."
+      ]
+    },
+    {
+      "baslik": "İtiraz Edilmezse veya Süre Kaçırılırsa",
+      "paragraflar": [
+        "Süresinde itiraz edilmezse takip kesinleşir ve alacaklı maaş, banka hesabı, araç ve taşınmaz gibi mal varlığı üzerine haciz isteyebilir. Banka hesaplarına uygulanan elektronik haciz hakkında <a href=\"/makale/e-haciz-nedir-nasil-kaldirilir.html\">e-haciz nedir, nasıl kaldırılır</a>, emekli aylığı hakkında ise <a href=\"/makale/emekli-maasina-haciz-konulur-mu.html\">emekli maaşına haciz konulur mu</a> yazılarımız yol gösterebilir.",
+        "Borçlu, ödeme emrinde belirtilen süre içinde ödeme yapmaz ve itiraz da etmezse, mal varlığını icra dairesine bildirmekle (mal beyanı) yükümlüdür (İİK m. 74). Mal beyanında bulunmamak, şikâyet üzerine disiplin hapsiyle sonuçlanabilir. Borçlu elinde olmayan nedenlerle süreyi kaçırdıysa, kanunun öngördüğü koşullarla gecikmiş itiraz yoluna başvurma imkânı bulunur (İİK m. 65); bu yolun şartları dar yorumlandığından ayrıntılı değerlendirme gerekir."
+      ]
+    },
+    {
+      "baslik": "İtirazdan Sonra Ne Olur?",
+      "paragraflar": [
+        "İtiraz üzerine duran takibe devam etmek isteyen alacaklı, itirazın tebliğinden itibaren <strong>bir yıl içinde</strong> genel mahkemede itirazın iptali davası açabilir (İİK m. 67) veya elindeki belgenin niteliğine göre icra mahkemesinden itirazın kaldırılmasını isteyebilir (İİK m. 68). Davanın sonunda itirazın haksız olduğu anlaşılırsa, borçlu aleyhine talep üzerine alacağın <strong>yüzde yirmisinden az olmamak üzere</strong> icra inkâr tazminatına hükmedilebilir. Bu nedenle borcu bildiği hâlde yalnızca zaman kazanmak için itiraz etmek, borçluya ek maliyet doğurabilir.",
+        "Kredi kartı ve tüketici kredisi borçlarına özgü durumlar (yapılandırma, faiz hesabı, tüketici hakem heyeti) için <a href=\"/makale/kredi-karti-borcu-icraya-dustu-ne-yapmali-2026.html\">kredi kartı borcu icraya düştü</a> rehberimize, alacaklının açacağı dava için <a href=\"/dilekce/itirazin-iptali-dava-dilekce.html\">itirazın iptali dava dilekçesi</a> örneğine bakabilirsiniz. Borcun miktarı, zamanaşımı, ödeme yapılmış olması veya imzanın sahteliği gibi itiraz sebepleri somut belgelerle değerlendirilmelidir."
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "soru": "Ödeme emrine itiraz süresi kaç gün?",
+      "cevap": "Genel haciz yoluyla ilamsız takipte (örnek 7) tebliğden itibaren 7 gün, çek, senet ve poliçeye dayanan kambiyo takibinde (örnek 10) 5 gündür. Süre tebliğ tarihinden başlar."
+    },
+    {
+      "soru": "Ödeme emrine itiraz nereye yapılır?",
+      "cevap": "İlamsız takipte takibi yürüten icra dairesine, kambiyo takibinde ise icra mahkemesine yapılır. Kambiyo takibinde icra dairesine yapılan itiraz sonuç doğurmaz."
+    },
+    {
+      "soru": "İtiraz edersem haciz gelir mi?",
+      "cevap": "İlamsız takipte süresinde yapılan itiraz takibi durdurur; alacaklı mahkeme yoluna gitmeden haciz isteyemez. Kambiyo takibinde ise itiraz takibi kendiliğinden durdurmaz, icra mahkemesinin durdurma kararı gerekir."
+    },
+    {
+      "soru": "Borcum var ama ödeyemiyorum, ne yapmalıyım?",
+      "cevap": "Borç kabul ediliyorsa itiraz etmek yerine alacaklıyla taksit veya yapılandırma görüşülebilir; ödeme yapılamıyorsa ödeme emrindeki süre içinde mal beyanında bulunulması gerekir."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "2004 sayılı İcra ve İflas Kanunu (m. 60-74, 167-170) — mevzuat.gov.tr",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3"
+    },
+    {
+      "ad": "7201 sayılı Tebligat Kanunu — mevzuat.gov.tr",
+      "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7201&MevzuatTur=1&MevzuatTertip=3"
+    },
+    {
+      "ad": "UYAP Vatandaş Portal — dosya sorgulama",
+      "url": "https://vatandas.uyap.gov.tr/"
+    }
+  ],
+  "kaynak_metni": "Süreler ve itiraz merciileri takip türüne göre değiştiğinden, somut dosyada ödeme emrinde yazan örnek numarası ve süre esas alınmalıdır.",
+  "ilgili": [
+    {
+      "baslik": "İlamsız Takibe Borca İtiraz Dilekçesi",
+      "url": "/dilekce/ilamsiz-takibe-borca-itiraz-dilekcesi.html"
+    },
+    {
+      "baslik": "Kredi Kartı Borcu İcraya Düştü: Ne Yapmalı?",
+      "url": "/makale/kredi-karti-borcu-icraya-dustu-ne-yapmali-2026.html"
+    },
+    {
+      "baslik": "E-Haciz Nedir, Nasıl Kaldırılır?",
+      "url": "/makale/e-haciz-nedir-nasil-kaldirilir.html"
+    },
+    {
+      "baslik": "İtirazın İptali Dava Dilekçesi",
+      "url": "/dilekce/itirazin-iptali-dava-dilekce.html"
+    }
+  ]
+}
