@@ -9,6 +9,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  var cerezIzin=null;try{cerezIzin=localStorage.getItem('cerez-izin');}catch(e){}
+  gtag('consent','default',{analytics_storage:cerezIzin==='evet'?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
   gtag('js', new Date());
   gtag('config', 'G-HM0Z2WGG3M');
 </script>
@@ -458,7 +460,8 @@ body{background:#2a1210 radial-gradient(ellipse at top,#3b1714 0%,#240e0c 60%,#1
 <h2>3. İşleme Amaçları</h2>
 <p>Kişisel verileriniz; sorularınıza ve taleplerinize dönüş yapılması, randevu süreçlerinin yürütülmesi, sitede sunulan bilgilendirici içeriklerin ve araçların geliştirilmesi, site trafiğinin ve kullanımının istatistiksel olarak ölçülmesi ile hukuki yükümlülüklerin yerine getirilmesi amaçlarıyla işlenmektedir.</p>
 <h2>4. Hukuki Sebepler ve Toplama Yöntemi</h2>
-<p>Kişisel verileriniz, sitedeki formlar, asistan, arama kutusu ve çerezler aracılığıyla elektronik ortamda otomatik yollarla toplanmaktadır. Verileriniz KVKK m. 5/2 uyarınca; bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (c), veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi (ç) ve temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (f) hukuki sebeplerine dayanılarak işlenmektedir. Analiz amaçlı çerezler ve yurt dışına aktarım bakımından mevzuatın gerektirdiği hallerde açık rızanıza başvurulur.</p>
+<p>Kişisel verileriniz, sitedeki formlar, asistan, arama kutusu ve çerezler aracılığıyla elektronik ortamda otomatik yollarla toplanmaktadır. Verileriniz KVKK m. 5/2 uyarınca; bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (c), veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi (ç) ve temel hak ve özgürlüklerinize zarar vermemek kaydıyla veri sorumlusunun meşru menfaati (f) hukuki sebeplerine dayanılarak işlenmektedir. Analiz amaçlı (Google Analytics) çerezler yalnızca sitedeki çerez bandında “Kabul et” seçeneğini işaretlemeniz, yani açık rızanız hâlinde etkinleşir; rıza vermemeniz sitenin kullanımını etkilemez. Yurt dışına aktarım bakımından da mevzuatın gerektirdiği hallerde açık rızanıza başvurulur.</p>
+<p>Çerez tercihinizi dilediğiniz zaman değiştirebilir veya verdiğiniz rızayı geri alabilirsiniz: <button type="button" onclick="window.cerezTercihi&&window.cerezTercihi()" style="border:1px solid #b8860b;background:transparent;color:inherit;border-radius:6px;padding:4px 10px;cursor:pointer;font:inherit">Çerez tercihlerini aç</button></p>
 <h2>5. Aktarım</h2>
 <p>Asistan, arama ve form verileri Google LLC'ye ait hizmetler (Google Apps Script / Google E-Tablolar) üzerinde; ziyaret istatistikleri Google Analytics üzerinde saklanmaktadır. Bu hizmetlerin sunucuları yurt dışında bulunabileceğinden verileriniz, KVKK m. 9'da öngörülen usul ve esaslara uygun olarak yurt dışına aktarılabilir. Verileriniz bunun dışında, yalnızca kanunen yetkili kamu kurum ve kuruluşlarının talebi halinde ve mevzuatın izin verdiği ölçüde paylaşılır.</p>
 <h2>6. Saklama Süresi</h2>

@@ -349,3 +349,51 @@ if (typeof window.menuKapat !== 'function') {
   document.addEventListener('click', olc, true);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kur); else kur();
 })();
+
+/* Çerez onayı (KVKK): Google Analytics çerezleri yalnızca "Kabul et" ile etkinleşir.
+   Varsayılan izin her sayfanın <head> bölümünde 'denied' olarak ayarlanır (Google izin modu).
+   Tercihi değiştirmek için: window.cerezTercihi() */
+(function () {
+  'use strict';
+  var ANAHTAR = 'cerez-izin';
+  function oku() { try { return localStorage.getItem(ANAHTAR); } catch (e) { return null; } }
+  function yaz(v) { try { localStorage.setItem(ANAHTAR, v); } catch (e) {} }
+  function uygula(v) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', { analytics_storage: v === 'evet' ? 'granted' : 'denied' });
+    }
+  }
+  function kapat() { var b = document.getElementById('cerez-bandi'); if (b) b.remove(); }
+  function goster() {
+    if (document.getElementById('cerez-bandi')) return;
+    if (!document.getElementById('cerez-stil')) {
+      var st = document.createElement('style');
+      st.id = 'cerez-stil';
+      st.textContent =
+        '#cerez-bandi{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;' +
+        'background:#1f1d1a;color:#f3efe6;border:1px solid #b8860b;border-radius:10px;padding:14px 16px;' +
+        'font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}' +
+        '#cerez-bandi p{margin:0 0 10px}#cerez-bandi a{color:#e5c069}' +
+        '#cerez-bandi .cb-dugmeler{display:flex;gap:8px;flex-wrap:wrap}' +
+        '#cerez-bandi button{flex:1 1 120px;min-height:40px;border-radius:6px;border:1px solid #b8860b;cursor:pointer;font:inherit;font-weight:600}' +
+        '#cerez-bandi .cb-kabul{background:#b8860b;color:#1f1d1a}#cerez-bandi .cb-red{background:transparent;color:#f3efe6}';
+      document.head.appendChild(st);
+    }
+    var b = document.createElement('div');
+    b.id = 'cerez-bandi';
+    b.setAttribute('role', 'dialog');
+    b.setAttribute('aria-label', 'Çerez tercihi');
+    b.innerHTML =
+      '<p>Bu sitede, zorunlu olanlar dışında yalnızca ziyaret istatistikleri için Google Analytics çerezleri kullanılır. ' +
+      'Bu çerezler ancak onay verirseniz etkinleşir. Ayrıntılar: <a href="/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>.</p>' +
+      '<div class="cb-dugmeler"><button type="button" class="cb-kabul">Kabul et</button>' +
+      '<button type="button" class="cb-red">Reddet</button></div>';
+    b.querySelector('.cb-kabul').addEventListener('click', function () { yaz('evet'); uygula('evet'); kapat(); });
+    b.querySelector('.cb-red').addEventListener('click', function () { yaz('hayir'); uygula('hayir'); kapat(); });
+    document.body.appendChild(b);
+  }
+  window.cerezTercihi = goster;
+  function baslat() { if (!oku()) goster(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', baslat);
+  else baslat();
+})();
