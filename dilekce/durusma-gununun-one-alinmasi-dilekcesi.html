@@ -612,7 +612,7 @@ EKLER: [Gerekçeyi gösteren belgeler]
 function dlkMetin(){return document.getElementById('dlk-metin').innerText;}
 function dlkKopyala(b){navigator.clipboard&&navigator.clipboard.writeText(dlkMetin()).then(function(){b.textContent='Kopyalandı ✓';});}
 function dlkWord(ad){var p=dlkMetin().split('\n').map(function(s){var e=s.replace(/&/g,'&amp;').replace(/</g,'&lt;');return '<p style="margin:0 0 6pt">'+(e||'&nbsp;')+'</p>';}).join('');
-var L='<',h=L+'html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">'+L+'head>'+L+'meta charset="utf-8">'+L+'/head>'+L+'body style="font-family:Times New Roman;font-size:12pt">'+p+L+'/body>'+L+'/html>';
+var L='<',h=L+'html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">'+L+'head>'+L+'meta charset="utf-8">'+L+'/'+'head>'+L+'body style="font-family:Times New Roman;font-size:12pt">'+p+L+'/'+'body>'+L+'/'+'html>';
 var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿',h],{type:'application/msword'}));a.download=ad+'.doc';document.body.appendChild(a);a.click();a.remove();
 if(typeof gtag==='function')gtag('event','dilekce_indir',{dilekce:ad});}
 </script>

@@ -16,8 +16,8 @@ if (typeof window.menuKapat !== 'function') {
   var WA_LINK = 'https://wa.me/905459594845';
   var LOG_URL = 'https://script.google.com/macros/s/AKfycbwxLk2mG7mIRbSOxrA62yukb5gmHuihFWTPRN7BSZ6d6F_aYuUX53ScKErtdgK5N8pLKQ/exec?mesaj=';
 
-  var M = function (id, t) { return { t: t, u: '/makale/' + id + '.html' }; };
-  var D = function (id, t) { return { t: t, u: '/dilekce/' + id + '.html' }; };
+  var M = function (id, t) { return { t: t, u: '/'+'makale/' + id + '.html' }; };
+  var D = function (id, t) { return { t: t, u: '/'+'dilekce/' + id + '.html' }; };
   var H = function (id, t) { return { t: t, u: '/haber/' + id + '.html' }; };
 
   /* k: anahtar kelimeler (Türkçe karaktersiz, küçük harf yazın)
@@ -154,8 +154,8 @@ if (typeof window.menuKapat !== 'function') {
       fetch('/emsal-kararlar.json').then(function (r) { return r.json(); }).catch(function () { return []; })
     ]).then(function (v) {
       ICERIK = [];
-      v[0].forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/makale/' + x.id + '.html', m: norm(x.baslik + ' ' + x.ozet + ' ' + x.kategori), tip: 'Makale' }); });
-      v[1].forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/dilekce/' + x.id + '.html', m: norm(x.baslik + ' ' + x.aciklama), tip: 'Dilekçe' }); });
+      v[0].forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/'+'makale/' + x.id + '.html', m: norm(x.baslik + ' ' + x.ozet + ' ' + x.kategori), tip: 'Makale' }); });
+      v[1].forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/'+'dilekce/' + x.id + '.html', m: norm(x.baslik + ' ' + x.aciklama), tip: 'Dilekçe' }); });
       v[2].forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/haber/' + x.id + '.html', m: norm(x.baslik + ' ' + x.ozet), tip: 'Haber' }); });
       (v[3] || []).forEach(function (x) { ICERIK.push({ t: x.baslik, u: '/emsal/' + x.id + '.html', m: norm(x.baslik + ' ' + x.ozet + ' ' + x.kategori + ' ' + x.mahkeme), tip: 'Emsal Karar' }); });
       return ICERIK;
