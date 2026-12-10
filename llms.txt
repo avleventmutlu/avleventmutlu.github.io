@@ -20,6 +20,22 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 - [Hesaplama Araçları](https://avleventmutlu.com.tr/araclar.html): İnfaz, süre, kıdem-ihbar tazminatı, kira artışı hesaplama
 - [Hukuk Haberleri](https://avleventmutlu.com.tr/haberler.html): Mevzuat değişiklikleri ve güncel gelişmeler
 
+## Hizmet Bölgeleri
+
+- [Beylikdüzü Avukat](https://avleventmutlu.com.tr/beylikduzu-avukat.html): Beylikdüzü'nde avukat: ceza ve bilişim suçları, boşanma, nafaka, işçi alacakları ve icra. Büyükçekmece ve Bakırköy adliyelerinde takip.
+- [Esenyurt Avukat](https://avleventmutlu.com.tr/esenyurt-avukat.html): Esenyurt'ta avukat: ceza ve bilişim suçları, boşanma, nafaka ve işçi alacakları. Büyükçekmece Adliyesi'nde dava takibi, Beylikdüzü'nde büro.
+- [Büyükçekmece Avukat](https://avleventmutlu.com.tr/buyukcekmece-avukat.html): Büyükçekmece'de ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Büyükçekmece Adliyesi'nde aktif dava takibi.
+- [Avcılar Avukat](https://avleventmutlu.com.tr/avcilar-avukat.html): Avcılar'da ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Küçükçekmece Adliyesi'nde aktif dava takibi.
+- [Bakırköy Avukat](https://avleventmutlu.com.tr/bakirkoy-avukat.html): Bakırköy'de ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Bakırköy Adliyesi'nde aktif dava takibi.
+- [Bahçelievler Avukat](https://avleventmutlu.com.tr/bahcelievler-avukat.html): Bahçelievler'de ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Bakırköy Adliyesi'nde aktif dava takibi.
+- [Bayrampaşa Avukat](https://avleventmutlu.com.tr/bayrampasa-avukat.html): Bayrampaşa'da ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Çağlayan Adliyesi'nde aktif dava takibi.
+- [Şişli Avukat](https://avleventmutlu.com.tr/sisli-avukat.html): Şişli'de ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Çağlayan Adliyesi'nde aktif dava takibi.
+- [Üsküdar Avukat](https://avleventmutlu.com.tr/uskudar-avukat.html): Üsküdar'da ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Anadolu Adliyesi'nde aktif dava takibi.
+- [Maltepe Avukat](https://avleventmutlu.com.tr/maltepe-avukat.html): Maltepe'de ceza, aile, iş ve tazminat davalarında avukatlık hizmeti. Anadolu Adliyesi'nde aktif dava takibi.
+- [Avrupa Yakası Avukat](https://avleventmutlu.com.tr/avrupa-yakasi-avukat.html): İstanbul Avrupa yakasında ceza, aile, iş ve tazminat davalarında avukatlık hizmeti: Beylikdüzü, Büyükçekmece, Esenyurt, Avcılar, Bakırköy, Şişli.
+- [Anadolu Yakası Avukat](https://avleventmutlu.com.tr/anadolu-yakasi-avukat.html): İstanbul Anadolu yakasında ceza, aile, iş ve tazminat davalarında avukatlık hizmeti: Kadıköy, Üsküdar, Maltepe, Pendik, Kartal ve diğer ilçeler.
+- [İstanbul Avukat](https://avleventmutlu.com.tr/istanbul-avukat.html): İstanbul'da avukat: ceza ve bilişim suçları, boşanma, iş ve miras davaları. Büyükçekmece, Bakırköy ve Çağlayan adliyelerinde takip.
+
 ## Rehberler (Makaleler)
 
 - [Düğün Takıları Kimin? Ziynet Eşyası Alacağı Davası ve İspat (2026)](https://avleventmutlu.com.tr/makale/dugun-takilari-kimin-ziynet-esyasi-alacagi-davasi-2026.html): Boşanmada düğün takıları kime kalır? Yargıtay'ın yeni yaklaşımı, ziynet eşyası alacağı davasında ispat, aynen iade veya bedel ve zamanaşımı.
@@ -281,6 +297,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 - [IBAN ve Hesap Kullandıranlara Yarı Oranında Ceza İndirimi: TCK 158/4 Yürürlükte](https://avleventmutlu.com.tr/haber/iban-hesap-kullandirma-ceza-indirimi-tck-158-4.html) (2 Ağustos 2026)
 - [12. Yargı Paketi Yürürlüğe Girdi: 7589 Sayılı Kanun Neleri Değiştirdi?](https://avleventmutlu.com.tr/haber/12-yargi-paketi-yururlukte-7589.html) (31 Temmuz 2026)
 - [Kıdem Tazminatı Tavanı 73.729,87 TL Oldu](https://avleventmutlu.com.tr/haber/kidem-tazminati-tavani-temmuz-2026.html) (3 Temmuz 2026)
+- [2026 Asgari Ücret 28.075 TL: İşçi Alacaklarına ve Tazminatlara Yansıyan Değişiklikler](https://avleventmutlu.com.tr/haber/2026-asgari-ucret-28075-isci-haklari.html) (14 Nisan 2026)
 
 ## Optional
 
