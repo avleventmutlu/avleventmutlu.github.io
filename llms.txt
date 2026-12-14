@@ -38,6 +38,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Rehberler (Makaleler)
 
+- [Yalancı Demek Hakaret mi? Yargıtay ve AYM Kararlarına Göre (2026)](https://avleventmutlu.com.tr/makale/yalanci-demek-hakaret-mi-yargitay-aym.html): Birine yalancı demek hakaret suçu mu? Yargıtay'ın ağır eleştiri yaklaşımı, AYM'nin ifade özgürlüğü kararı, cezası, şikâyet süresi ve tazminat ihtimali.
 - [Düğün Takıları Kimin? Ziynet Eşyası Alacağı Davası ve İspat (2026)](https://avleventmutlu.com.tr/makale/dugun-takilari-kimin-ziynet-esyasi-alacagi-davasi-2026.html): Boşanmada düğün takıları kime kalır? Yargıtay'ın yeni yaklaşımı, ziynet eşyası alacağı davasında ispat, aynen iade veya bedel ve zamanaşımı.
 - [İkamet İzni Reddedildi veya İptal Edildi: Ne Yapmalı, Dava Süresi Kaç Gün? (2026)](https://avleventmutlu.com.tr/makale/ikamet-izni-reddedildi-iptal-edildi-ne-yapmali-dava-2026.html): İkamet izni reddedilen, iptal edilen veya uzatılmayan yabancı 60 gün içinde idare mahkemesinde dava açabilir. Ülkeyi terk süresi ve sınır dışı riski.
 - [Sınır Dışı (Deport) Kararına İtiraz: 7 Günlük Dava Süresi ve Süreç (2026)](https://avleventmutlu.com.tr/makale/sinir-disi-deport-kararina-itiraz-7-gun-2026.html): Sınır dışı etme kararına karşı tebliğden itibaren 7 gün içinde idare mahkemesinde dava açılır. Sınır dışı nedenleri, idari gözetim ve giriş yasağı.
@@ -270,6 +271,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Güncel Haberler
 
+- [Yargıtay: Anne Hayattayken Kardeşlerin Yaptığı Miras Paylaşım Protokolü İptal Edildi](https://avleventmutlu.com.tr/haber/yargitay-anne-hayattayken-miras-paylasim-protokolu-iptal-2026.html) (14 Aralık 2026)
 - [2027 Yeniden Değerleme Oranı Yüzde 27,83 Oldu: Trafik Cezaları, Harçlar ve İdari Para Cezaları Artıyor](https://avleventmutlu.com.tr/haber/2027-yeniden-degerleme-orani-yuzde-27-83-trafik-cezalari-harclar.html) (2 Aralık 2026)
 - [Yargıtay: 3 Yıl Sonra Boyası Atan Sıfır Araç Gizli Ayıp Sayıldı, Ayıpsız Misliyle Değişim Onandı](https://avleventmutlu.com.tr/haber/yargitay-sifir-arac-tavan-boyasi-gizli-ayip-misliyle-degisim-2026.html) (2 Aralık 2026)
 - [Yargıtay: Kalp Emojisi Tek Başına Kusur Değil, Gizli Ortam Kaydı Hukuka Aykırı Delil](https://avleventmutlu.com.tr/haber/yargitay-emoji-bosanma-ortam-dinlemesi-karari-2026.html) (13 Kasım 2026)
