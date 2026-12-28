@@ -38,6 +38,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Rehberler (Makaleler)
 
+- [Apartman veya Site Toplantısında Alınan Karara İtiraz: Kat Malikleri Kurulu Kararının İptali Davası](https://avleventmutlu.com.tr/makale/apartman-toplanti-kararina-itiraz-iptal-davasi-suresi.html): Apartman veya site toplantısında alınan karara nasıl itiraz edilir? 1 ay ve 6 aylık dava süresi, zorunlu arabuluculuk, davalı, mahkeme ve iptal sebepleri.
 - [Ölünceye Kadar Bakma Sözleşmesi: Bakmadı, Ne Olur? Bakılan Kişi ve Mirasçıların Hakları (2026)](https://avleventmutlu.com.tr/makale/olunceye-kadar-bakma-sozlesmesi-bakmadi-ne-olur.html): Evini bakım karşılığında devreden kişiye bakılmazsa sözleşme bozulur mu? Bakılan kişinin fesih hakkı, mirasçıların muvazaa, şekil ve tenkis yolları.
 - [Kiralık Ev İçin Kapora Gönderdim, Ev Çıkmadı: Ne Yapmalıyım? (2026)](https://avleventmutlu.com.tr/makale/kiralik-ev-kapora-dolandiriciligi-ne-yapmali-2026.html): Kiralık ev ilanına kapora gönderdiniz ama ev sahibine ulaşamıyor musunuz? İlk 24 saat, banka, suç duyurusu, IBAN sahibi ve ev gerçekse kapora iadesi.
 - [Yıllık İzne Denk Gelen Hafta Tatili ve Bayram İzinden Düşülür mü? (Yargıtay 2026)](https://avleventmutlu.com.tr/makale/yillik-izin-hafta-tatili-bayram-izinden-dusulur-mu-2026.html): Yıllık izne denk gelen hafta tatili, bayram ve genel tatil izinden düşülemez. Yargıtay'ın Aralık 2026 kararı, izin süreleri, izin ücreti ve 5 yıllık zamanaşımı.
@@ -274,6 +275,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 
 ## Güncel Haberler
 
+- [Yargıtay: Telefonla Teyit Almadan E-posta Talimatıyla Hesabı Boşaltan Banka Zarardan Sorumlu](https://avleventmutlu.com.tr/haber/yargitay-banka-teyitsiz-e-posta-havale-zarardan-sorumlu-2026.html) (28 Aralık 2026)
 - [2027 Parasal Sınırlar: İstinaf 63.000 TL, Temyiz 871.000 TL, Senetle İspat 52.000 TL](https://avleventmutlu.com.tr/haber/2027-parasal-sinirlar-istinaf-temyiz-senetle-ispat.html) (22 Aralık 2026)
 - [Yargıtay: Instagram'daki Randevu Mesajları ve Aynı Eve Giriş Zina Delili Sayıldı (Aralık 2026)](https://avleventmutlu.com.tr/haber/yargitay-instagram-mesajlari-zina-guven-sarsici-davranis-2026.html) (21 Aralık 2026)
 - [Yargıtay: Anne Hayattayken Kardeşlerin Yaptığı Miras Paylaşım Protokolü İptal Edildi](https://avleventmutlu.com.tr/haber/yargitay-anne-hayattayken-miras-paylasim-protokolu-iptal-2026.html) (14 Aralık 2026)
@@ -313,6 +315,7 @@ Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki danışmanlık
 - [KVKK Aydınlatma Metni](https://avleventmutlu.com.tr/kvkk-aydinlatma-metni.html)
 
 ## Dilekçe Örnekleri
+- [Kat Malikleri Kurulu Kararının İptali Dava Dilekçesi Örneği](https://avleventmutlu.com.tr/dilekce/kat-malikleri-kurulu-kararinin-iptali-dava-dilekcesi.html): Kanuna veya yönetim planına aykırı alınan kat malikleri kurulu kararının iptali ve gerekiyorsa uygulamasının tedbiren durdurulması için sulh hukuk mahkemesine sunulabilecek örnek dilekçe.
 - [Ziynet Eşyası (Düğün Takıları) Alacağı Dava Dilekçesi Örneği](https://avleventmutlu.com.tr/dilekce/ziynet-esyasi-alacagi-dava-dilekcesi.html): Düğünde takılan ve karşı tarafta kalan ziynet eşyalarının aynen iadesi, iade mümkün değilse dava tarihindeki değerinin ödenmesi için aile mahkemesinde açılacak davaya ilişkin örnek dilekçe ve dikkat edilecek noktalar.
 - [Senet (Bono) ve Çek Takibine İtiraz Dilekçesi: Borca ve İmzaya İtiraz](https://avleventmutlu.com.tr/dilekce/senet-bono-icra-takibine-itiraz-dilekcesi-5-gun.html): Senet (bono), çek veya poliçeye dayanan kambiyo senetlerine özgü haciz yoluyla takipte, örnek 10 ödeme emrinin tebliğinden itibaren 5 gün içinde icra mahkemesine yapılacak borca, imzaya, zamanaşımına ve yetkiye itiraz için örnek dilekçe.
 - [Sınır Dışı Etme (Deport) Kararının İptali Dava Dilekçesi Örneği](https://avleventmutlu.com.tr/dilekce/sinir-disi-etme-kararinin-iptali-dava-dilekcesi.html): Hakkında 6458 sayılı Kanun'a göre sınır dışı etme kararı verilen yabancının, kararın tebliğinden itibaren 7 gün içinde idare mahkemesinde açacağı iptal ve yürütmeyi durdurma davası için örnek dilekçe ve dikkat edilecek noktalar.
